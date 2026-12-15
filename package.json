@@ -1,0 +1,19 @@
+{
+  "name": "turing-fractal-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "homepage": "https://mehmet-akiff.github.io/turing-fractal-lab/",
+  "description": "Real-time Gray-Scott reaction-diffusion morphogenesis brush & dual-plane Mandelbrot-Julia fractal explorer in WebGL2 and TypeScript",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.8"
+  }
+}
